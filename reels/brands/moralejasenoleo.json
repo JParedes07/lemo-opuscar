@@ -1,10 +1,72 @@
 {
+  "account": "moralejasenoleo",
   "name": "Moralejas en Óleo",
   "handle": "@moralejasenoleo",
-  "logo": null,
-  "position": "center",
-  "opacity": 0.45,
-  "size": 40,
-  "color": "auto",
-  "shadow": true
+  "platform": "instagram",
+  "language": "es",
+  "content": "Fábulas, mitos y cuentos con moraleja; contenido educativo y de valores.",
+
+  "watermark": {
+    "logo": null,
+    "position": "center",
+    "opacity": 0.45,
+    "size": 40,
+    "color": "auto",
+    "shadow": true
+  },
+
+  "style": {
+    "slug": "impasto",
+    "name": "Impasto Oil Painting / Óleo empastado",
+    "notes": "Mundo en grises; el color vuelve con la espátula en el momento clave de la historia."
+  },
+
+  "format": {
+    "size": "1080x1920",
+    "duration_s": [30, 45],
+    "cover": {
+      "hold_min_s": 4,
+      "read_aloud": true,
+      "text": "Título grande + mensaje principal, leídos por la voz (frase l0): ese es el gancho.",
+      "font": "serif crema, título a la izquierda, dentro del recorte 3:4 (y 240–1680)"
+    },
+    "subtitles": { "burned_in": true, "min_px": 60, "max_lines": 2 }
+  },
+
+  "voice": {
+    "engine": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "rate": "-6%",
+    "where": "en el PC (edge-tts está bloqueado en la nube)",
+    "fallback": { "engine": "kokoro", "lang": "es", "voice": "em_alex" },
+    "tone": "Natural, como quien cuenta una historia: frases unidas con conectores (entonces, pero, así que, al final…), pausada pero sin arrastrarse."
+  },
+
+  "music": {
+    "style": "Fondo sutil y continuo que acompaña el tono de la historia (fábula, mito, cuento): base sostenida + ostinato temático + un instrumento melódico en las pausas, con reverb de sala.",
+    "fill_gaps": true,
+    "sfx": "Siempre se conservan; solo se controla su volumen (ducking), nunca se quitan.",
+    "mix": {
+      "voice_over_rest_db_avg": 12,
+      "voice_over_rest_db_worst50ms": 8,
+      "duck_music_db": -21,
+      "duck_amb_db": -17,
+      "duck_fx_db": -18,
+      "lookahead_s": 0.3
+    }
+  },
+
+  "caption": {
+    "tone": "Cálido y reflexivo, frases cortas, segunda persona. Primera línea = gancho.",
+    "structure": ["gancho (1.ª línea)", "historia breve", "✨ Moraleja", "💬 pregunta para comentar", "📌 guárdalo y compártelo", "🦊 síguenos para la próxima moraleja"],
+    "emoji": "🦊",
+    "hashtags_base": ["#moralejas", "#reflexiones", "#historiasconvalores", "#pinturaaloleo", "#arteenmovimiento", "#frasesdevida"],
+    "hashtags_total": 12,
+    "extras": ["3 opciones de gancho", "texto alternativo", "consejos al subir (portada = primer cuadro, audio original, sin subtítulos automáticos)"]
+  },
+
+  "delivery": {
+    "folder": "reels/moralejasenoleo/<video>/",
+    "files": ["<video>_moralejasenoleo.mp4", "portada_<video>.jpg", "subtitles_es.srt", "publicacion_instagram.md", "fuente_<video>.tgz"]
+  }
 }
