@@ -1,0 +1,78 @@
+{
+  "_ayuda": "Plantilla de perfil de cuenta. Copia a reels/brands/<cuenta>.json, rellena y borra las claves que empiezan por _. Ver reels/README.md §5.",
+
+  "account": "<cuenta-sin-arroba>",
+  "name": "<Nombre visible de la cuenta>",
+  "handle": "@<cuenta>",
+  "platform": "instagram",
+  "language": "es",
+  "content": "<De qué trata la cuenta: temas, público, propósito>",
+
+  "watermark": {
+    "_ayuda": "Lo usa reels/watermark.py. position: center (regla por defecto) | top-center | top-left | top-right | bottom-center. color: auto o #hex. logo: PNG relativo a este archivo, o null.",
+    "logo": null,
+    "position": "center",
+    "opacity": 0.45,
+    "size": 40,
+    "color": "auto",
+    "shadow": true
+  },
+
+  "style": {
+    "_ayuda": "Carpeta del estilo en styles/ (ver styles/README.md) y lo propio de la cuenta dentro de ese estilo.",
+    "slug": "<impasto | ink-wash | ...>",
+    "name": "<Nombre del estilo>",
+    "notes": "<Rasgos fijos de la cuenta: paleta, motivo recurrente, tipo de portada>"
+  },
+
+  "format": {
+    "size": "1080x1920",
+    "duration_s": [30, 45],
+    "cover": {
+      "hold_min_s": 4,
+      "read_aloud": true,
+      "text": "Título + mensaje principal, leídos por la voz (frase l0) como gancho.",
+      "font": "<tipo y posición del título>"
+    },
+    "subtitles": { "burned_in": true, "min_px": 60, "max_lines": 2 }
+  },
+
+  "voice": {
+    "_ayuda": "edge-tts en el PC; en la nube solo Kokoro (es: ef_dora, em_alex, em_santa).",
+    "engine": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "rate": "-6%",
+    "where": "en el PC",
+    "fallback": { "engine": "kokoro", "lang": "es", "voice": "em_alex" },
+    "tone": "Natural, con conectores entre frases, pausada pero sin arrastrarse."
+  },
+
+  "music": {
+    "style": "<Fondo sutil y continuo acorde al tema de la cuenta>",
+    "fill_gaps": true,
+    "sfx": "Siempre se conservan; solo se controla su volumen (ducking), nunca se quitan.",
+    "mix": {
+      "_ayuda": "La voz siempre por encima: ≥ 12 dB en promedio y ≥ 8 dB en el peor tramo de 50 ms sobre música + efectos.",
+      "voice_over_rest_db_avg": 12,
+      "voice_over_rest_db_worst50ms": 8,
+      "duck_music_db": -21,
+      "duck_amb_db": -17,
+      "duck_fx_db": -18,
+      "lookahead_s": 0.3
+    }
+  },
+
+  "caption": {
+    "tone": "<Tono del texto de la publicación>",
+    "structure": ["gancho (1.ª línea)", "historia breve", "mensaje / moraleja", "pregunta para comentar", "guárdalo y compártelo", "síguenos"],
+    "emoji": "<emoji de la cuenta>",
+    "hashtags_base": ["#<fijo1>", "#<fijo2>"],
+    "hashtags_total": 12,
+    "extras": ["3 opciones de gancho", "texto alternativo", "consejos al subir"]
+  },
+
+  "delivery": {
+    "folder": "reels/<cuenta>/<video>/",
+    "files": ["<video>_<cuenta>.mp4", "portada_<video>.jpg", "subtitles_es.srt", "publicacion_instagram.md", "fuente_<video>.tgz"]
+  }
+}
