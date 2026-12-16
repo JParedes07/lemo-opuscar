@@ -2,8 +2,8 @@
   "name": "Moralejas en Óleo",
   "handle": "@moralejasenoleo",
   "logo": null,
-  "position": "top-left",
-  "opacity": 0.7,
+  "position": "center",
+  "opacity": 0.45,
   "size": 40,
   "color": "auto",
   "shadow": true

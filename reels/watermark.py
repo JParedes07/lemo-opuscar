@@ -3,7 +3,7 @@
   python reels/watermark.py <input.mp4|.jpg> reels/brands/<account>.json <output>
 
 Brand file: handle (text), logo (optional PNG path, relative to the brand file; drawn as a circle),
-position (top-right | top-left | bottom-center), opacity 0–1, size (px of the handle text),
+position (center | top-center | top-right | top-left | bottom-center; default center), opacity 0–1, size (px of the handle text),
 color ('auto' picks dark or light ink from the picture behind it, or a hex colour), shadow.
 Positions keep clear of Instagram's Reels UI: the top 12 % (header), the right column of buttons
 (55–90 % of the height) and the bottom 22 % (caption). Video audio is copied untouched."""
@@ -46,8 +46,10 @@ def make_mark(brand, W, H, base, bg=None):
         im = Image.alpha_composite(sh.filter(ImageFilter.GaussianBlur(s * .12)), im); dr = ImageDraw.Draw(im)
     dr.text((x0 + lw, cy - th // 2 - tb[1]), text, font=font, fill=col)
     a = float(brand.get('opacity', .7)); im.putalpha(im.split()[3].point(lambda v: int(v * a)))
-    pos = brand.get('position', 'top-right'); mx = int(W * .035)
-    if pos == 'top-left': xy = (mx, int(H * .13))
+    pos = brand.get('position', 'center'); mx = int(W * .035)
+    if pos == 'center': xy = ((W - bw) // 2, (H - bh) // 2)
+    elif pos == 'top-center': xy = ((W - bw) // 2, int(H * .13))
+    elif pos == 'top-left': xy = (mx, int(H * .13))
     elif pos == 'bottom-center': xy = ((W - bw) // 2, int(H * .74))
     else: xy = (W - bw - mx, int(H * .13))
     return im, xy

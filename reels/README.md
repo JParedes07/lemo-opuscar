@@ -19,18 +19,18 @@ Guía corta para producir un Reel (9:16, 1080×1920) con gancho, voz en español
 - Comprobación en `mix.py`: en cada frase la voz debe quedar ≥ 12 dB sobre todo lo demás en promedio y ≥ 8 dB en el peor tramo de 50 ms; si no, la mezcla falla.
 
 ## 3. Portada
-Cada Reel abre con la portada fija unos 4 s (título + mensaje principal) y luego sigue la historia; ese primer cuadro sirve como portada al subirlo. Para la imagen aparte, renderiza un cuadro con `?poster=1` (la página dibuja el título grande) y guárdalo como `poster.jpg`. Mantén el título dentro del recorte 3:4 del perfil (entre y=240 y y=1680).
+Cada Reel abre con la portada fija (título + mensaje principal) **leída en voz** (frase `l0` en `lines.json`; la portada dura lo que esa frase + ~0,5 s, mínimo 4 s): el gancho es la voz, no se espera que el usuario lea. Luego sigue la historia; ese primer cuadro sirve como portada al subirlo. Para la imagen aparte, renderiza un cuadro con `?poster=1` (la página dibuja el título grande) y guárdalo como `poster.jpg`. Mantén el título dentro del recorte 3:4 del perfil (entre y=240 y y=1680).
 
 ## 4. Marca de agua por cuenta
 Cada cuenta tiene un archivo en `reels/brands/<cuenta>.json`:
 
 ```json
 { "name": "Moralejas en Óleo", "handle": "@moralejasenoleo", "logo": null,
-  "position": "top-left", "opacity": 0.7, "size": 40, "color": "auto", "shadow": true }
+  "position": "center", "opacity": 0.45, "size": 40, "color": "auto", "shadow": true }
 ```
 
 - `logo`: ruta a un PNG (por ejemplo el avatar del zorro), relativa al archivo de la marca; se dibuja en círculo junto al @.
-- `position`: `top-left`, `top-right` o `bottom-center` (todas fuera de la interfaz de Reels).
+- `position`: `center` (por defecto y regla de la cuenta: la marca va siempre en el centro del cuadro, semitransparente), `top-center`, `top-left`, `top-right` o `bottom-center`.
 - `color`: `auto` elige tinta oscura o clara según el fondo detrás de la marca.
 
 Aplicar (video o portada):
