@@ -19,6 +19,9 @@ Guía corta para producir un Reel (9:16, 1080×1920) con gancho, voz en español
 - **Nunca eliminar los efectos: solo controlar su volumen.** Deben seguir oyéndose, por debajo de la voz. Si un efecto se pierde, súbelo un poco en su pista (o `FONDO_LUFS=-28`), sin pasar el límite de 12 dB.
 - El script mide al final: la voz debe quedar **≥ 12 dB** por encima del fondo. Si avisa, baja `FONDO_LUFS` (p. ej. `FONDO_LUFS=-34`).
 
+## 2c. Entrega: video + contenido para Instagram
+Cada Reel final se entrega con su `instagram.md` al lado: texto de portada, descripción lista para pegar (gancho en la 1.ª línea, historia breve, moraleja, llamada a guardar/compartir/comentar), 3–5 hashtags, primer comentario para fijar, texto alternativo y notas de publicación. Ejemplo: `reels/_inbox/bambu-jorge-natural/instagram.md`.
+
 ## 3. Portada
 Renderiza un cuadro final con `?poster=1` (la página dibuja el título grande) y guárdalo como `poster.jpg`. Mantén el título dentro del recorte 3:4 del perfil (entre y=240 y y=1680).
 
