@@ -16,6 +16,7 @@ Guía corta para producir un Reel (9:16, 1080×1920) con gancho, voz en español
 
 ## 2b. Mezcla: la voz SIEMPRE por encima de los efectos
 - Mezcla con `sh reels/mezcla_voz.sh voz.wav mezcla.wav musica.wav efectos.wav …` antes de `mux.sh`: voz a −16 LUFS, música y efectos a −30 LUFS con limitador (ningún golpe llega a los picos de la voz) y agachados mientras hay voz.
+- **Nunca eliminar los efectos: solo controlar su volumen.** Deben seguir oyéndose, por debajo de la voz. Si un efecto se pierde, súbelo un poco en su pista (o `FONDO_LUFS=-28`), sin pasar el límite de 12 dB.
 - El script mide al final: la voz debe quedar **≥ 12 dB** por encima del fondo. Si avisa, baja `FONDO_LUFS` (p. ej. `FONDO_LUFS=-34`).
 
 ## 3. Portada
