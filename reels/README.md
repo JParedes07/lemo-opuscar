@@ -13,8 +13,13 @@ Guía corta para producir un Reel (9:16, 1080×1920) con gancho, voz en español
 - Sin internet: `core/tts/tts.py` con `"lang": "es"` y voz `em_alex`, `ef_dora` o `em_santa` (Kokoro).
 - Verifica: `core/tts/asr_check.py lines.json voz/ --lang es`.
 
+### Voz siempre por encima
+- Voz pausada, clara y natural: Jorge `es-MX-JorgeNeural` a `-12%`, compresión suave (no aplastarla).
+- Bajo la voz, la música baja ~13 dB y los efectos y el ambiente ~16 dB; el ducking empieza 0,3 s antes de cada frase.
+- Comprobación en `mix.py`: en cada frase la voz debe quedar ≥ 12 dB sobre todo lo demás en promedio y ≥ 8 dB en el peor tramo de 50 ms; si no, la mezcla falla.
+
 ## 3. Portada
-Renderiza un cuadro final con `?poster=1` (la página dibuja el título grande) y guárdalo como `poster.jpg`. Mantén el título dentro del recorte 3:4 del perfil (entre y=240 y y=1680).
+Cada Reel abre con la portada fija unos 4 s (título + mensaje principal) y luego sigue la historia; ese primer cuadro sirve como portada al subirlo. Para la imagen aparte, renderiza un cuadro con `?poster=1` (la página dibuja el título grande) y guárdalo como `poster.jpg`. Mantén el título dentro del recorte 3:4 del perfil (entre y=240 y y=1680).
 
 ## 4. Marca de agua por cuenta
 Cada cuenta tiene un archivo en `reels/brands/<cuenta>.json`:
