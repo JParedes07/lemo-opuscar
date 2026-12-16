@@ -12,6 +12,11 @@ Guía corta para producir un Reel (9:16, 1080×1920) con gancho, voz en español
 - En tu PC (con internet): `.venv/Scripts/python core/tts/tts_zh.py lines.json voz/ --voice es-MX-JorgeNeural` (edge-tts; también `es-MX-DaliaNeural`, `es-ES-AlvaroNeural`…).
 - Sin internet: `core/tts/tts.py` con `"lang": "es"` y voz `em_alex`, `ef_dora` o `em_santa` (Kokoro).
 - Verifica: `core/tts/asr_check.py lines.json voz/ --lang es`.
+- **Voz de la cuenta: pausada, clara, limpia y sobre todo natural.** Jorge (`es-MX-JorgeNeural`) a `"rate": "-7%"`: más lento empieza a sonar arrastrado. La pausa se da en el montaje (0,5–0,8 s entre frases), no bajando más la velocidad. Si una palabra se oye mal (p. ej. "por fin brotó" → "rotó"), usa `"say"` con una pausa ("por fin… brotó"); el subtítulo no cambia.
+
+## 2b. Mezcla: la voz SIEMPRE por encima de los efectos
+- Mezcla con `sh reels/mezcla_voz.sh voz.wav mezcla.wav musica.wav efectos.wav …` antes de `mux.sh`: voz a −16 LUFS, música y efectos a −30 LUFS con limitador (ningún golpe llega a los picos de la voz) y agachados mientras hay voz.
+- El script mide al final: la voz debe quedar **≥ 12 dB** por encima del fondo. Si avisa, baja `FONDO_LUFS` (p. ej. `FONDO_LUFS=-34`).
 
 ## 3. Portada
 Renderiza un cuadro final con `?poster=1` (la página dibuja el título grande) y guárdalo como `poster.jpg`. Mantén el título dentro del recorte 3:4 del perfil (entre y=240 y y=1680).
