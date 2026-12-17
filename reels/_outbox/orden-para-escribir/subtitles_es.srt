@@ -1,0 +1,95 @@
+1
+00:00:00,300 --> 00:00:03,593
+Un trabajo largo no se escribe en el orden en que se lee.
+
+2
+00:00:04,900 --> 00:00:06,470
+Abres un documento en blanco.
+
+3
+00:00:06,500 --> 00:00:10,800
+Escribes «Introducción»… y ahí te quedas, mirando el cursor.
+
+4
+00:00:10,850 --> 00:00:12,260
+No es falta de talento.
+
+5
+00:00:12,290 --> 00:00:14,440
+Empezaste por la parte más difícil:
+
+6
+00:00:14,470 --> 00:00:17,465
+explicar algo que todavía no terminaste.
+
+7
+00:00:18,365 --> 00:00:21,255
+Una guía clásica para escribir tesis lo dice claro:
+
+8
+00:00:21,285 --> 00:00:24,805
+con un orden lógico, escribir se vuelve mucho más fácil.
+
+9
+00:00:24,835 --> 00:00:26,597
+Son cuatro pasos.
+
+10
+00:00:27,497 --> 00:00:30,427
+Primero, arma el esqueleto: solo los títulos.
+
+11
+00:00:30,457 --> 00:00:33,718
+Qué hiciste, qué encontraste y qué significa.
+
+12
+00:00:34,618 --> 00:00:37,958
+Segundo, empieza por lo que ya sabes: lo que hiciste.
+
+13
+00:00:37,988 --> 00:00:39,978
+El método casi se escribe solo,
+
+14
+00:00:40,008 --> 00:00:42,215
+porque solo tienes que contarlo.
+
+15
+00:00:43,115 --> 00:00:46,335
+Tercero, los resultados, y después qué significan.
+
+16
+00:00:46,365 --> 00:00:48,295
+La introducción va casi al final,
+
+17
+00:00:48,325 --> 00:00:50,545
+cuando ya sabes a dónde lleva.
+
+18
+00:00:51,445 --> 00:00:54,105
+Y cuarto, el resumen se escribe al último.
+
+19
+00:00:54,135 --> 00:00:57,365
+Luego, una lista final: ¿cada tabla tiene título?
+
+20
+00:00:57,395 --> 00:00:59,847
+¿Cada cita está en la bibliografía?
+
+21
+00:01:00,847 --> 00:01:04,007
+Así que, la próxima vez que la página en blanco te gane,
+
+22
+00:01:04,037 --> 00:01:05,667
+no empieces por el principio.
+
+23
+00:01:05,697 --> 00:01:07,427
+Empieza por lo que ya sabes.
+
+24
+00:01:07,457 --> 00:01:10,400
+Guarda este video para tu próximo trabajo.
