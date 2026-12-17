@@ -4,7 +4,7 @@
   "handle": "@loqnoteensenaron",
   "platform": "instagram",
   "language": "es",
-  "content": "Crecimiento personal y aprendizaje: métodos para pensar, aprender y decidir mejor, uno por video, explicados en pasos.",
+  "content": "Cultura general con temas diversos (historia, ciencia, mente, dinero, mundo), explicados simple y paso a paso.",
   "watermark": {
     "logo": null,
     "position": "center",
@@ -99,6 +99,19 @@
       "subtitles_es.srt",
       "publicacion_instagram.md",
       "fuente_<video>.tgz"
+    ]
+  },
+  "brand": {
+    "logo": "reels/brands/assets/loqnoteensenaron_logo.png",
+    "logo_name": "E · subrayado coral (elegido 17 dic)",
+    "colors": {
+      "crema": "#FFF4E6",
+      "tinta": "#1B1B1B",
+      "coral": "#FF6B4A"
+    },
+    "fonts": [
+      "DM Serif Display (regular + italic)",
+      "Jost"
     ]
   }
 }
