@@ -1,0 +1,104 @@
+{
+  "account": "loquenoteensenaron",
+  "name": "Lo Que No Te Enseñaron",
+  "handle": "@loquenoteensenaron",
+  "platform": "instagram",
+  "language": "es",
+  "content": "Crecimiento personal y aprendizaje: métodos para pensar, aprender y decidir mejor, uno por video, explicados en pasos.",
+  "watermark": {
+    "logo": null,
+    "position": "center",
+    "opacity": 0.35,
+    "size": 36,
+    "color": "auto",
+    "shadow": true
+  },
+  "style": {
+    "slug": "marker-paper",
+    "name": "Marker on Paper / Marcador sobre papel",
+    "notes": "Hoja blanca, plumón negro = estructura y suposiciones, azul = hechos, rojo = lo que buscamos / la respuesta (último trazo). Una hoja por paso, número de hoja en círculo, cambio de hoja por despegue. Secundario: stick-explainer."
+  },
+  "format": {
+    "size": "1080x1920",
+    "duration_s": [
+      60,
+      90
+    ],
+    "cover": {
+      "hold_min_s": 4,
+      "read_aloud": true,
+      "text": "Título + mensaje principal, leídos por la voz (frase l0) como gancho.",
+      "font": "Kalam Bold escrita en la hoja, pregunta grande arriba a la izquierda + diagrama; dentro del recorte 3:4"
+    },
+    "subtitles": {
+      "burned_in": true,
+      "min_px": 54,
+      "max_lines": 2,
+      "style": "tira de papel rasgado, Kalam, centrada en y≈1440"
+    }
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "rate": "-6%",
+    "where": "en el PC",
+    "fallback": {
+      "engine": "kokoro",
+      "lang": "es",
+      "voice": "em_alex"
+    },
+    "tone": "Natural, con conectores entre frases, pausada pero sin arrastrarse."
+  },
+  "music": {
+    "style": "Ambiental \"que piensa\": colchones suaves continuos, pizzicato lento, notas de guitarra en las pausas, campanita solo cuando cae el rojo.",
+    "fill_gaps": true,
+    "sfx": "Siempre se conservan; solo se controla su volumen (ducking), nunca se quitan.",
+    "mix": {
+      "_ayuda": "La voz siempre por encima: ≥ 12 dB en promedio y ≥ 8 dB en el peor tramo de 50 ms sobre música + efectos.",
+      "voice_over_rest_db_avg": 12,
+      "voice_over_rest_db_worst50ms": 8,
+      "duck_music_db": -10,
+      "duck_amb_db": -9,
+      "duck_fx_db": -7,
+      "lookahead_s": 0.5
+    }
+  },
+  "caption": {
+    "tone": "Directo y útil, segunda persona, frases cortas. Primera línea = gancho.",
+    "structure": [
+      "gancho (1.ª línea)",
+      "historia breve",
+      "el método en pasos",
+      "💬 pregunta para comentar",
+      "📌 guárdalo",
+      "✏️ síguenos para el próximo método"
+    ],
+    "emoji": "✏️",
+    "hashtags_base": [
+      "#loquenoteensenaron",
+      "#crecimientopersonal",
+      "#aprendizaje",
+      "#pensamientocritico",
+      "#desarrollopersonal",
+      "#aprenderaaprender"
+    ],
+    "hashtags_total": 12,
+    "extras": [
+      "3 opciones de gancho",
+      "texto alternativo",
+      "consejos al subir",
+      "carrusel con la hoja final de cada paso"
+    ]
+  },
+  "delivery": {
+    "folder": "reels/loquenoteensenaron/<video>/",
+    "files": [
+      "<video>_loquenoteensenaron.mp4",
+      "portada_<video>.jpg",
+      "subtitles_es.srt",
+      "publicacion_instagram.md",
+      "carrusel/",
+      "fuente_<video>.tgz"
+    ]
+  }
+}
