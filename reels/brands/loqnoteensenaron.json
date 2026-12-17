@@ -14,9 +14,9 @@
     "shadow": true
   },
   "style": {
-    "slug": "marker-paper",
-    "name": "Marker on Paper / Marcador sobre papel",
-    "notes": "Hoja blanca, plumón negro = estructura y suposiciones, azul = hechos, rojo = lo que buscamos / la respuesta (último trazo). Una hoja por paso, número de hoja en círculo, cambio de hoja por despegue. Secundario: stick-explainer."
+    "slug": "stick-explainer",
+    "name": "Stick-figure Explainer / Monigotes explicativos",
+    "notes": "Elegido por la persona (17 dic) frente a marcador sobre papel. Papel crema con grano, monigotes de tinta, tipografía Jost, UN solo color de acento rojo para la idea clave; escenas por corte limpio. Plantilla: films/pp-monigotes/ (fuente_pp-monigotes.tgz). Secundario: marker-paper."
   },
   "format": {
     "size": "1080x1920",
@@ -25,16 +25,16 @@
       90
     ],
     "cover": {
-      "hold_min_s": 4,
+      "hold_min_s": 3.2,
       "read_aloud": true,
-      "text": "Título + mensaje principal, leídos por la voz (frase l0) como gancho.",
-      "font": "Kalam Bold escrita en la hoja, pregunta grande arriba a la izquierda + diagrama; dentro del recorte 3:4"
+      "text": "Gancho corto de UNA idea, leído por la voz (frase l0).",
+      "font": "Jost 600, pregunta grande arriba a la izquierda + monigotes; dentro del recorte 3:4"
     },
     "subtitles": {
       "burned_in": true,
-      "min_px": 54,
+      "min_px": 46,
       "max_lines": 2,
-      "style": "tira de papel rasgado, Kalam, centrada en y≈1440"
+      "style": "Jost 500, abajo a la izquierda con barra de acento roja, y≈1420"
     }
   },
   "voice": {
@@ -47,10 +47,12 @@
       "lang": "es",
       "voice": "em_alex"
     },
-    "tone": "Natural, con conectores entre frases, pausada pero sin arrastrarse."
+    "tone": "Natural y ágil: Jorge -6 % acelerado 10 % (films/pace.py), pausas entre frases ≤ 0,3 s, nada de ganchos largos.",
+    "tempo": 1.1,
+    "max_pause_s": 0.3
   },
   "music": {
-    "style": "Ambiental \"que piensa\": colchones suaves continuos, pizzicato lento, notas de guitarra en las pausas, campanita solo cuando cae el rojo.",
+    "style": "Ambiental continuo (colchones suaves, pizzicato lento, guitarra en las pausas); efectos ligeros de monigotes: pops, kalimba al unir, toques suaves, campanita en el acento.",
     "fill_gaps": true,
     "sfx": "Siempre se conservan; solo se controla su volumen (ducking), nunca se quitan.",
     "mix": {
@@ -86,8 +88,7 @@
     "extras": [
       "3 opciones de gancho",
       "texto alternativo",
-      "consejos al subir",
-      "carrusel con la hoja final de cada paso"
+      "consejos al subir"
     ]
   },
   "delivery": {
@@ -97,7 +98,6 @@
       "portada_<video>.jpg",
       "subtitles_es.srt",
       "publicacion_instagram.md",
-      "carrusel/",
       "fuente_<video>.tgz"
     ]
   }
