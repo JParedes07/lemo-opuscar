@@ -1,7 +1,7 @@
 {
-  "account": "loquenoteensenaron",
+  "account": "loqnoteensenaron",
   "name": "Lo Que No Te Enseñaron",
-  "handle": "@loquenoteensenaron",
+  "handle": "@loqnoteensenaron",
   "platform": "instagram",
   "language": "es",
   "content": "Crecimiento personal y aprendizaje: métodos para pensar, aprender y decidir mejor, uno por video, explicados en pasos.",
@@ -75,7 +75,7 @@
     ],
     "emoji": "✏️",
     "hashtags_base": [
-      "#loquenoteensenaron",
+      "#loqnoteensenaron",
       "#crecimientopersonal",
       "#aprendizaje",
       "#pensamientocritico",
@@ -91,9 +91,9 @@
     ]
   },
   "delivery": {
-    "folder": "reels/loquenoteensenaron/<video>/",
+    "folder": "reels/loqnoteensenaron/<video>/",
     "files": [
-      "<video>_loquenoteensenaron.mp4",
+      "<video>_loqnoteensenaron.mp4",
       "portada_<video>.jpg",
       "subtitles_es.srt",
       "publicacion_instagram.md",
