@@ -52,5 +52,6 @@ python reels/watermark.py films/<nombre>/poster.jpg   reels/brands/moralejasenol
 ## 5. Trabajar con varias cuentas
 - **Un perfil por cuenta.** Para una cuenta nueva copia [`brands/_plantilla.json`](brands/_plantilla.json) a `brands/<cuenta>.json`, rellena cada `<…>` y borra las claves `_ayuda`.
 - **Una carpeta por cuenta** en los archivos del proyecto: `reels/<cuenta>/<video>/` (por ejemplo `reels/moralejasenoleo/prometeo/`), con el video marcado, la portada, `subtitles_es.srt`, `publicacion_instagram.md` y la fuente.
+- **Una sola carpeta por video, sin carpetas de versiones.** Nada de `-v2`, `-v3`, `-monigotes` ni copias por estilo o voz: cada revisión sobrescribe los archivos de `reels/<cuenta>/<video>/` con el mismo nombre (en los archivos del proyecto y en la carpeta del PC). Si se prueba otro estilo o voz, al decidir queda solo la versión elegida en esa carpeta. Las versiones viejas solo se guardan si se piden, y entonces van a una subcarpeta `_archivo/` dentro de la del video.
 - **Un hilo por video**, nombrando la cuenta en el pedido: "Prometeo para @moralejasenoleo". Si el pedido no nombra la cuenta, se usa la última con la que se trabajó y se dice cuál.
 - El mismo master puede salir para otra cuenta: basta con volver a aplicar la marca con el otro perfil (si comparten estilo y voz).
