@@ -16,7 +16,7 @@
   "style": {
     "slug": "stick-explainer",
     "name": "Stick-figure Explainer / Monigotes explicativos",
-    "notes": "Elegido por la persona (17 dic) frente a marcador sobre papel. Papel crema con grano, monigotes de tinta, tipografía Jost, UN solo color de acento rojo para la idea clave; escenas por corte limpio. Plantilla: films/pp-monigotes/ (fuente_pp-monigotes.tgz). Secundario: marker-paper."
+    "notes": "Elegido por la persona (17 dic). FORMATO APROBADO (18 dic, reel «Deja de empezar por la introducción»): gancho que lleva la contraria; reto al espectador con cuenta regresiva 3-2-1 y respuesta a mitad del video; UNA escena continua sin cortes (los mismos objetos y el mismo monigote viajan de principio a fin, títulos que se deslizan, cámara con leve movimiento y zoom en cada revelación); cierre «¿Acertaste? Dímelo en los comentarios» + «Guárdalo». Papel crema, tinta, Jost, un solo acento rojo = la verdad. Plantilla: films/tesis-orden-v2/ (fuente_orden-para-escribir.tgz)."
   },
   "format": {
     "size": "1080x1920",
@@ -52,7 +52,7 @@
     "max_pause_s": 0.3
   },
   "music": {
-    "style": "Ambiental continuo (colchones suaves, pizzicato lento, guitarra en las pausas); efectos ligeros de monigotes: pops, kalimba al unir, toques suaves, campanita en el acento.",
+    "style": "Groove alegre y rítmico (nunca ambiental plano): ~104 BPM, I–vi–IV–V, cajón, shaker, palmas, marimba, bajo, ukelele y glockenspiel (samples CC0). Secciones guiadas por la historia: groove (portada) → reto (sin batería, reloj y marimba que sube) → bloqueo (tensión mínima) → build → drop en la revelación → outro con remate. Efectos: pops, saltos, tipeo, garabatos, campanitas en cada número rojo.",
     "fill_gaps": true,
     "sfx": "Siempre se conservan; solo se controla su volumen (ducking), nunca se quitan.",
     "mix": {
@@ -62,7 +62,9 @@
       "duck_music_db": -10,
       "duck_amb_db": -9,
       "duck_fx_db": -7,
-      "lookahead_s": 0.5
+      "lookahead_s": 0.35,
+      "attack_s": 0.25,
+      "release_s": 0.9
     }
   },
   "caption": {
