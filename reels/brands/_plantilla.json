@@ -73,6 +73,7 @@
 
   "delivery": {
     "folder": "reels/<cuenta>/<video>/",
+    "_ayuda_folder": "Una sola carpeta por video: cada revisión sobrescribe los mismos archivos; nunca carpetas -v2/-v3 ni por estilo. Versiones viejas solo si se piden, en <video>/_archivo/.",
     "files": ["<video>_<cuenta>.mp4", "portada_<video>.jpg", "subtitles_es.srt", "publicacion_instagram.md", "fuente_<video>.tgz"]
   }
 }
