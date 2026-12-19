@@ -22,7 +22,7 @@ Qué hace y por qué suena más humano:
 3. **Pausas según el sentido, con variación** (±15 %): coma ≈ 0,16 s, punto ≈ 0,38 s, pregunta ≈ 0,55 s, puntos suspensivos ≈ 0,45 s, y `||` en el texto = silencio de suspense ≈ 0,85 s (antes de revelar algo o después de retar a quien mira).
 4. **Respiraciones suaves** al empezar cada frase y en las pausas largas (≈ 27 dB bajo la voz; `--sin-respiraciones` las quita).
 
-Cómo escribir el guion (`lines.json`) para que suene natural:
+**Antes de la voz, el guion:** se redacta siempre con [`voz/GUION.md`](voz/GUION.md) (frases cortas y variadas, de tú, conectores hablados, números como se dicen, puntuación que dirige la voz). Resumen:
 - Como se habla: frases unidas con conectores («y ojo», «así que», «pero»), segunda persona, frases de largo variado.
 - La puntuación manda en las pausas: pon comas donde se respira, `?` en las preguntas, `…` para dejar algo en el aire, `||` para el suspense. Si `||` no debe verse en los subtítulos, ponlo solo en `"say"`.
 - `"pausa_despues": 0.8` en una frase fuerza el silencio que la sigue.
