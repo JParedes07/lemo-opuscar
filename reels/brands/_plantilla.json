@@ -38,11 +38,12 @@
   },
 
   "voice": {
-    "_ayuda": "edge-tts en el PC; en la nube solo Kokoro (es: ef_dora, em_alex, em_santa).",
+    "_ayuda": "Solo voces gratuitas: edge-tts (nube o PC) y, sin red, Kokoro. La voz se genera SIEMPRE con reels/voz/voz_natural.py; la velocidad va en rate, nunca se acelera después.",
     "engine": "edge-tts",
     "voice": "es-MX-JorgeNeural",
     "rate": "-6%",
-    "where": "en el PC",
+    "pipeline": "reels/voz/voz_natural.py (una sola toma, pausas según la puntuación con variación, sin acelerar después, respiraciones suaves). Obligatorio para toda voz de cualquier cuenta; ver reels/README.md §2.",
+    "where": "en la nube o en el PC",
     "fallback": { "engine": "kokoro", "lang": "es", "voice": "em_alex" },
     "tone": "Natural, con conectores entre frases, pausada pero sin arrastrarse."
   },

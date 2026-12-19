@@ -37,7 +37,8 @@
     "engine": "edge-tts",
     "voice": "es-MX-JorgeNeural",
     "rate": "-6%",
-    "where": "en el PC (edge-tts está bloqueado en la nube)",
+    "pipeline": "reels/voz/voz_natural.py (una sola toma, pausas según la puntuación con variación, sin acelerar después, respiraciones suaves). Obligatorio para toda voz de cualquier cuenta; ver reels/README.md §2.",
+    "where": "en la nube o en el PC (solo voces gratuitas)",
     "fallback": { "engine": "kokoro", "lang": "es", "voice": "em_alex" },
     "tone": "Natural, como quien cuenta una historia: frases unidas con conectores (entonces, pero, así que, al final…), pausada pero sin arrastrarse."
   },
