@@ -1,0 +1,113 @@
+{
+  "account": "loqnoteensenaron",
+  "name": "Lo Que No Te Enseñaron",
+  "handle": "@loqnoteensenaron",
+  "platform": "instagram",
+  "language": "es",
+  "content": "Cultura general con temas diversos (historia, ciencia, mente, dinero, mundo), explicados simple y paso a paso.",
+  "watermark": {
+    "logo": null,
+    "position": "center",
+    "opacity": 0.35,
+    "size": 36,
+    "color": "auto",
+    "shadow": true
+  },
+  "style": {
+    "slug": "stick-explainer",
+    "name": "Stick-figure Explainer / Monigotes explicativos",
+    "notes": "Elegido por la persona (17 dic) frente a marcador sobre papel. Papel crema con grano, monigotes de tinta, tipografía Jost, UN solo color de acento rojo para la idea clave; escenas por corte limpio. Plantilla: films/pp-monigotes/ (fuente_pp-monigotes.tgz). Secundario: marker-paper."
+  },
+  "format": {
+    "size": "1080x1920",
+    "duration_s": [
+      60,
+      90
+    ],
+    "cover": {
+      "hold_min_s": 3.2,
+      "read_aloud": true,
+      "text": "Gancho corto de UNA idea, leído por la voz (frase l0).",
+      "font": "Jost 600, pregunta grande arriba a la izquierda + monigotes; dentro del recorte 3:4"
+    },
+    "subtitles": {
+      "burned_in": true,
+      "min_px": 46,
+      "max_lines": 2,
+      "style": "Jost 500, abajo a la izquierda con barra de acento roja, y≈1420"
+    }
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "rate": "+14%",
+    "pipeline": "reels/voz/voz_natural.py (una sola toma, pausas según la puntuación con variación, sin acelerar después, respiraciones suaves). Obligatorio para toda voz de cualquier cuenta; ver reels/README.md §2.",
+    "script": "Guion redactado como se habla según reels/voz/GUION.md (repasar su lista antes de generar la voz).",
+    "where": "en la nube o en el PC (solo voces gratuitas)",
+    "fallback": { "engine": "kokoro", "lang": "es", "voice": "em_alex" },
+    "tone": "Natural y ágil, como hablando con un amigo; ganchos cortos. La velocidad va en rate (+14 %: la persona pidió ~1,10× sobre +4 %, dic. 19); nunca se acelera después."
+  },
+  "music": {
+    "style": "Ambiental continuo (colchones suaves, pizzicato lento, guitarra en las pausas); efectos ligeros de monigotes: pops, kalimba al unir, toques suaves, campanita en el acento.",
+    "fill_gaps": true,
+    "sfx": "Siempre se conservan; solo se controla su volumen (ducking), nunca se quitan.",
+    "mix": {
+      "_ayuda": "La voz siempre por encima: ≥ 12 dB en promedio y ≥ 8 dB en el peor tramo de 50 ms sobre música + efectos.",
+      "voice_over_rest_db_avg": 12,
+      "voice_over_rest_db_worst50ms": 8,
+      "duck_music_db": -10,
+      "duck_amb_db": -9,
+      "duck_fx_db": -7,
+      "lookahead_s": 0.5
+    }
+  },
+  "caption": {
+    "tone": "Directo y útil, segunda persona, frases cortas. Primera línea = gancho.",
+    "structure": [
+      "gancho (1.ª línea)",
+      "historia breve",
+      "el método en pasos",
+      "💬 pregunta para comentar",
+      "📌 guárdalo",
+      "✏️ síguenos para el próximo método"
+    ],
+    "emoji": "✏️",
+    "hashtags_base": [
+      "#loqnoteensenaron",
+      "#crecimientopersonal",
+      "#aprendizaje",
+      "#pensamientocritico",
+      "#desarrollopersonal",
+      "#aprenderaaprender"
+    ],
+    "hashtags_total": 12,
+    "extras": [
+      "3 opciones de gancho",
+      "texto alternativo",
+      "consejos al subir"
+    ]
+  },
+  "delivery": {
+    "folder": "reels/loqnoteensenaron/<video>/",
+    "files": [
+      "<video>_loqnoteensenaron.mp4",
+      "portada_<video>.jpg",
+      "subtitles_es.srt",
+      "publicacion_instagram.md",
+      "fuente_<video>.tgz"
+    ]
+  },
+  "brand": {
+    "logo": "reels/brands/assets/loqnoteensenaron_logo.png",
+    "logo_name": "E · subrayado coral (elegido 17 dic)",
+    "colors": {
+      "crema": "#FFF4E6",
+      "tinta": "#1B1B1B",
+      "coral": "#FF6B4A"
+    },
+    "fonts": [
+      "DM Serif Display (regular + italic)",
+      "Jost"
+    ]
+  }
+}
