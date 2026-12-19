@@ -36,7 +36,7 @@
   "voice": {
     "engine": "edge-tts",
     "voice": "es-MX-JorgeNeural",
-    "rate": "-6%",
+    "rate": "+3%",
     "pipeline": "reels/voz/voz_natural.py (una sola toma, pausas según la puntuación con variación, sin acelerar después, respiraciones suaves). Obligatorio para toda voz de cualquier cuenta; ver reels/README.md §2.",
     "where": "en la nube o en el PC (solo voces gratuitas)",
     "fallback": { "engine": "kokoro", "lang": "es", "voice": "em_alex" },

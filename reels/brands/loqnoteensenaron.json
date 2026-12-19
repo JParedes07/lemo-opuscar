@@ -40,11 +40,11 @@
   "voice": {
     "engine": "edge-tts",
     "voice": "es-MX-JorgeNeural",
-    "rate": "+4%",
+    "rate": "+14%",
     "pipeline": "reels/voz/voz_natural.py (una sola toma, pausas según la puntuación con variación, sin acelerar después, respiraciones suaves). Obligatorio para toda voz de cualquier cuenta; ver reels/README.md §2.",
     "where": "en la nube o en el PC (solo voces gratuitas)",
     "fallback": { "engine": "kokoro", "lang": "es", "voice": "em_alex" },
-    "tone": "Natural y ágil, como hablando con un amigo; ganchos cortos. La velocidad va en rate (+4 % ≈ el antiguo Jorge −6 % acelerado 10 %); nunca se acelera después."
+    "tone": "Natural y ágil, como hablando con un amigo; ganchos cortos. La velocidad va en rate (+14 %: la persona pidió ~1,10× sobre +4 %, dic. 19); nunca se acelera después."
   },
   "music": {
     "style": "Ambiental continuo (colchones suaves, pizzicato lento, guitarra en las pausas); efectos ligeros de monigotes: pops, kalimba al unir, toques suaves, campanita en el acento.",
