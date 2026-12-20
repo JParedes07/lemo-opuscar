@@ -22,6 +22,20 @@ Léelo en voz alta como si se lo contaras a un amigo. Si en algún punto te qued
 |---|---|
 | y, pero, entonces, así que, o sea, total que, resulta que, por eso, y ahí está la trampa | por consiguiente, asimismo, cabe destacar, no obstante, en dicho, el cual, mediante, con respecto a |
 
+**Regla (todas las cuentas, todos los videos, desde el 20 dic.):** cada frase se engancha con la anterior con un conector hablado. Ninguna frase empieza «en seco» salvo el gancho. Es lo que más naturalidad da a la voz, porque la entonación pasa de una idea a la siguiente en vez de reiniciarse.
+- **Para arrancar o presentar:** mira, resulta que, fíjate, imagínate.
+- **Para seguir o sumar:** y, y además, entonces, pues, y ojo, que.
+- **Para contrastar o girar:** pero, en cambio, mejor, y aquí viene lo bueno.
+- **Para explicar o concluir:** porque, o sea, por eso, así que, al final.
+- En historias (fábulas, mitos): un día, entonces, pero, cuando, al final, y desde ese día.
+
+Antes y después (reel «Deja de pelear como pelea el grande», aprobado):
+| Antes | Con conectores |
+|---|---|
+| «Mira: alguien revisó doscientos años de guerras, solo las más desiguales. Un bando era diez veces más fuerte que el otro.» | «Mira, resulta que alguien revisó doscientos años de guerras, pero solo las más desiguales, esas en las que un bando era diez veces más fuerte que el otro.» |
+| «Casi una de cada tres. Y ahora viene lo bueno: cuando el pequeño…» | «Pues casi una de cada tres. Y ojo, que ahora viene lo bueno, porque cuando el pequeño…» |
+| «El grande gana cuando juegas su juego.» | «Porque, al final, el grande gana cuando juegas su juego.» |
+
 ## 4. Números, nombres y palabras difíciles
 - **Redondea como se dice:** «más de la mitad», no «el 54 %»; «hace casi cuarenta años», no «en 1985».
 - **Escribe en `"say"` cómo se pronuncia** lo que la voz puede leer mal: siglas, palabras en inglés y cifras. Por ejemplo, `"text": "Concorde (1976)"` y `"say": "el Concorde, en los años setenta"`.
@@ -51,6 +65,6 @@ La voz hace las pausas y la entonación a partir de los signos:
 - [ ] Leído en voz alta, sin tropiezos.
 - [ ] Ninguna frase de más de unas 20 palabras, y largos variados.
 - [ ] Le hablo de tú, con al menos una pregunta a quien mira.
-- [ ] Sin conectores de texto escrito ni voz pasiva.
+- [ ] Cada frase enlazada con la anterior por un conector hablado (salvo el gancho); sin conectores de texto escrito ni voz pasiva.
 - [ ] Números redondeados y palabras difíciles escritas en `"say"`.
 - [ ] Comas donde se respira, `||` antes de cada revelación.
