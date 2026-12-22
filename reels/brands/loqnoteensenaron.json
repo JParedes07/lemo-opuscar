@@ -16,7 +16,7 @@
   "style": {
     "slug": "stick-explainer",
     "name": "Stick-figure Explainer / Monigotes explicativos",
-    "notes": "Elegido por la persona (17 dic) frente a marcador sobre papel. Papel crema con grano, monigotes de tinta, tipografía Jost, UN solo color de acento rojo para la idea clave; escenas por corte limpio. Plantilla: films/pp-monigotes/ (fuente_pp-monigotes.tgz). Secundario: marker-paper."
+    "notes": "Elegido por la persona (17 dic) frente a marcador sobre papel. Papel crema con grano, monigotes de tinta, tipografía Jost, UN solo color de acento rojo para la idea clave; una sola escena continua, sin cortes: los mismos objetos y personajes se transforman de una idea a la siguiente, con la cámara siempre en movimiento suave. Formato aprobado: gancho a contracorriente, reto con cuenta atrás 3-2-1, respuesta a mitad del video y «¿Acertaste? Dímelo en los comentarios». Plantilla: fuente_orden-para-escribir.tgz. Secundario: marker-paper."
   },
   "format": {
     "size": "1080x1920",
@@ -41,14 +41,14 @@
     "engine": "edge-tts",
     "voice": "es-MX-JorgeNeural",
     "rate": "+14%",
-    "pipeline": "reels/voz/voz_natural.py (una sola toma, pausas según la puntuación con variación, sin acelerar después, respiraciones suaves). Obligatorio para toda voz de cualquier cuenta; ver reels/README.md §2.",
+    "pipeline": "reels/voz/voz_natural.py (una sola toma, pausas cortas con variación, ≤ 0,26 s salvo «||», sin acelerar después). Obligatorio para toda voz de cualquier cuenta; ver reels/README.md §2.",
     "script": "Guion redactado como se habla según reels/voz/GUION.md (repasar su lista antes de generar la voz).",
     "where": "en la nube o en el PC (solo voces gratuitas)",
     "fallback": { "engine": "kokoro", "lang": "es", "voice": "em_alex" },
     "tone": "Natural y ágil, como hablando con un amigo; ganchos cortos. La velocidad va en rate (+14 %: la persona pidió ~1,10× sobre +4 %, dic. 19); nunca se acelera después."
   },
   "music": {
-    "style": "Ambiental continuo (colchones suaves, pizzicato lento, guitarra en las pausas); efectos ligeros de monigotes: pops, kalimba al unir, toques suaves, campanita en el acento.",
+    "style": "Rítmica y alegre, ≈ 104 BPM (cajón, bajo, marimba, ukelele, glockenspiel), que sigue la tensión y la resolución de la historia; efectos ligeros de monigotes: pops, kalimba al unir, toques suaves, campanita en el acento.",
     "fill_gaps": true,
     "sfx": "Siempre se conservan; solo se controla su volumen (ducking), nunca se quitan.",
     "mix": {
@@ -60,6 +60,10 @@
       "duck_fx_db": -7,
       "lookahead_s": 0.5
     }
+  },
+  "closing": {
+    "say": "Esto no te lo enseñaron… pero ahora ya lo sabes. Síguenos y sigue aprendiendo lo que no te enseñaron.",
+    "screen": "logo + @cuenta + botón «Seguir» animado, unos 4 s; la música sube un poco"
   },
   "caption": {
     "tone": "Directo y útil, segunda persona, frases cortas. Primera línea = gancho.",

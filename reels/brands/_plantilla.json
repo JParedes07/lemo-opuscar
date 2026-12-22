@@ -42,7 +42,7 @@
     "engine": "edge-tts",
     "voice": "es-MX-JorgeNeural",
     "rate": "+3%",
-    "pipeline": "reels/voz/voz_natural.py (una sola toma, pausas según la puntuación con variación, sin acelerar después, respiraciones suaves). Obligatorio para toda voz de cualquier cuenta; ver reels/README.md §2.",
+    "pipeline": "reels/voz/voz_natural.py (una sola toma, pausas cortas con variación, ≤ 0,26 s salvo «||», sin acelerar después). Obligatorio para toda voz de cualquier cuenta; ver reels/README.md §2.",
     "script": "Guion redactado como se habla según reels/voz/GUION.md (repasar su lista antes de generar la voz).",
     "where": "en la nube o en el PC",
     "fallback": { "engine": "kokoro", "lang": "es", "voice": "em_alex" },
@@ -62,6 +62,11 @@
       "duck_fx_db": -18,
       "lookahead_s": 0.3
     }
+  },
+
+  "closing": {
+    "say": "<Frase de despedida de la cuenta: recompensa + invitación a seguir>",
+    "screen": "logo + @cuenta + botón «Seguir» animado, unos 4 s; la música sube un poco"
   },
 
   "caption": {

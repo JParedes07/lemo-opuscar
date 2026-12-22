@@ -6,11 +6,11 @@ Qué hace, en este orden:
   1. Una sola toma: todo el guion (todas las frases de lines.json) se genera en UNA llamada, así la entonación fluye
      de una frase a la siguiente y no vuelve a «empezar a leer» en cada frase.
   2. La velocidad se fija en la propia voz (perfil voice.rate); nunca se acelera después (nada de atempo: suena metálico).
-  3. Pausas según el sentido, con una ligera variación para que no suene a metrónomo:
-        coma ≈ 0,16 s · punto y coma / dos puntos ≈ 0,24 s · punto ≈ 0,38 s · pregunta o exclamación ≈ 0,55 s
-        puntos suspensivos / raya ≈ 0,45 s · «||» en el texto = pausa dramática ≈ 0,85 s (antes de revelar algo)
+  3. Pausas cortas, con una ligera variación para que no suene a metrónomo:
+        coma ≈ 0,16 s · los demás signos ≈ 0,24 s · nunca más de 0,26 s, para que el conector entre directo en su frase
+        «||» en el texto = pausa dramática ≈ 0,85 s (solo retos y revelaciones)
         silencio sin puntuación: como mucho 0,12 s.  Cada pausa varía ±15 % (semilla fija: el mismo texto da lo mismo).
-  4. Respiraciones suaves (muy bajas) en las pausas largas y al empezar cada frase después de la primera.
+  4. Respiraciones suaves (muy bajas) solo en las pausas largas («||» o "pausa_despues").
      --sin-respiraciones las quita.
 
 lines.json = [{"id": "l0", "text": "...", "say": "(opcional: texto a leer si difiere)", "pausa_despues": 0.6 (opcional)}, ...]
@@ -18,7 +18,7 @@ lines.json = [{"id": "l0", "text": "...", "say": "(opcional: texto a leer si dif
   y «||» donde quieras un silencio de suspense. «||» no aparece en los subtítulos si usas "text" sin él y "say" con él.
 
 Salida en out_dir:
-  <id>.wav       cada frase, 24 kHz mono (empieza con su respiración, si la hay)
+  <id>.wav       cada frase, 24 kHz mono (empieza con su respiración si sigue a una pausa larga)
   dur.json       {id: segundos}
   words.json     {id: [[palabra, inicio, fin], ...]}  (tiempos dentro de <id>.wav, para subtítulos y animación)
   gaps.json      {id: pausa recomendada ANTES de esa frase}: úsala como hueco en la línea de tiempo del video
@@ -29,8 +29,8 @@ import sys, os, re, json, io, asyncio, argparse, hashlib, unicodedata, subproces
 import numpy as np, soundfile as sf
 
 SR = 24000
-PAUSA = {',': .16, ';': .24, ':': .24, '.': .38, '?': .55, '!': .55, '¿': 0, '¡': 0, '…': .45, '—': .45, '–': .45}
-DRAMA = .85; SIN_PUNT = .12; FIN_FRASE_MIN = .42
+PAUSA = {',': .16, ';': .24, ':': .24, '.': .24, '?': .24, '!': .24, '¿': 0, '¡': 0, '…': .24, '—': .24, '–': .24}
+DRAMA = .85; SIN_PUNT = .12; FIN_FRASE_MIN = .24; PAUSA_MAX = .26   # tope de toda pausa que no sea dramática
 
 
 def norm(s):
@@ -141,8 +141,9 @@ def main():
     rng = np.random.default_rng(int(key, 16) % 2 ** 32); jit = lambda: rng.uniform(.85, 1.15)
     lvl = float(np.sqrt(np.mean(x[np.abs(x) > .02] ** 2))) * 10 ** (-27 / 20)   # respiración ≈ 27 dB bajo la voz
     lines = {l['id']: {'parts': [], 'words': [], 't': 0.0, 'gap': 0.0} for l in L}
-    for li, l in enumerate(L):                                   # cada frase (menos la primera) empieza con una inspiración
-        if li and not a.sin_respiraciones:
+    for li, l in enumerate(L):                                   # tras una pausa larga, la frase empieza con una inspiración
+        larga = li and (float(L[li - 1].get('pausa_despues', 0)) >= .4 or spoken[li - 1].endswith('||') or l.get('say', l['text']).strip().startswith('||'))
+        if larga and not a.sin_respiraciones:
             b = breath(rng, rng.uniform(.2, .28), lvl); D = lines[l['id']]
             D['parts'] += [b, np.zeros(int(.05 * SR), np.float32)]; D['t'] = len(b) / SR + .05
     stats = []; s_prev = int(max(0, W[0][1] - .03) * SR)
@@ -156,11 +157,11 @@ def main():
         if end_line:                                             # fin de frase: el silencio va a gaps.json, no dentro del wav
             seg = x[s_prev:s0]; D['parts'].append(fade(seg)); D['t'] += len(seg) / SR
             if nxt is not None:
-                g = float(L[li].get('pausa_despues', 0)) or (DRAMA if drama else max(FIN_FRASE_MIN, p)) * jit()
+                g = float(L[li].get('pausa_despues', 0)) or (DRAMA * jit() if drama else min(PAUSA_MAX, max(FIN_FRASE_MIN, p) * jit()))
                 lines[L[nxt[5]]['id']]['gap'] = round(g, 3); stats.append(g); s_prev = s1
             continue
         if p or drama or s1 - s0 > int(.03 * SR):               # pausa dentro de la frase
-            T = DRAMA * jit() if drama else (p * jit() if p else min((s1 - s0) / SR, SIN_PUNT))
+            T = DRAMA * jit() if drama else (min(PAUSA_MAX, p * jit()) if p else min((s1 - s0) / SR, SIN_PUNT))
             seg = x[s_prev:s0]; D['parts'].append(fade(seg)); D['t'] += len(seg) / SR
             sil = np.zeros(int(T * SR), np.float32)
             if T >= .4 and not a.sin_respiraciones:
@@ -172,7 +173,7 @@ def main():
     for l in L:
         D = lines[l['id']]; y = np.concatenate(D['parts']).astype(np.float32)
         sf.write(os.path.join(a.out, l['id'] + '.wav'), y, SR)
-        dur[l['id']] = round(len(y) / SR, 3); wj[l['id']] = [[w, a_, min(b_, dur[l['id']])] for w, a_, b_ in D['words']]; gaps[l['id']] = D['gap']
+        dur[l['id']] = round(len(y) / SR, 3); wj[l['id']] = [[w, max(0.0, a_), min(b_, dur[l['id']])] for w, a_, b_ in D['words']]; gaps[l['id']] = D['gap']
         if full: full.append(np.zeros(int(D['gap'] * SR), np.float32)); t += D['gap']
         tl[l['id']] = round(t, 3); full.append(y); t += len(y) / SR
     sf.write(os.path.join(a.out, 'full.wav'), np.concatenate(full), SR)
