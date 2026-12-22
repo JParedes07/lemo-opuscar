@@ -27,14 +27,15 @@ Léelo en voz alta como si se lo contaras a un amigo. Si en algún punto te qued
 - **Para seguir o sumar:** y, y además, entonces, pues, y ojo, que.
 - **Para contrastar o girar:** pero, en cambio, mejor, y aquí viene lo bueno.
 - **Para explicar o concluir:** porque, o sea, por eso, así que, al final.
+- **El conector va pegado a su frase:** en `"say"`, sin coma ni «…» justo después («Mira resulta que…», «Porque al final el grande…»). En `"text"` (subtítulos) se conserva la coma que pida la ortografía.
 - En historias (fábulas, mitos): un día, entonces, pero, cuando, al final, y desde ese día.
 
 Antes y después (reel «Deja de pelear como pelea el grande», aprobado):
-| Antes | Con conectores |
+| Antes | Con conectores (tal como va en `"say"`) |
 |---|---|
-| «Mira: alguien revisó doscientos años de guerras, solo las más desiguales. Un bando era diez veces más fuerte que el otro.» | «Mira, resulta que alguien revisó doscientos años de guerras, pero solo las más desiguales, esas en las que un bando era diez veces más fuerte que el otro.» |
+| «Mira: alguien revisó doscientos años de guerras, solo las más desiguales. Un bando era diez veces más fuerte que el otro.» | «Mira resulta que alguien revisó doscientos años de guerras, pero solo las más desiguales, esas en las que un bando era diez veces más fuerte que el otro.» |
 | «Casi una de cada tres. Y ahora viene lo bueno: cuando el pequeño…» | «Pues casi una de cada tres. Y ojo, que ahora viene lo bueno, porque cuando el pequeño…» |
-| «El grande gana cuando juegas su juego.» | «Porque, al final, el grande gana cuando juegas su juego.» |
+| «El grande gana cuando juegas su juego.» | «Porque al final el grande gana cuando juegas su juego.» |
 
 ## 4. Números, nombres y palabras difíciles
 - **Redondea como se dice:** «más de la mitad», no «el 54 %»; «hace casi cuarenta años», no «en 1985».
@@ -43,7 +44,7 @@ Antes y después (reel «Deja de pelear como pelea el grande», aprobado):
 
 ## 5. La puntuación es la dirección de la voz
 La voz hace las pausas y la entonación a partir de los signos:
-- **Coma** donde respirarías al hablar, y solo ahí.
+- **Coma** donde respirarías al hablar, y solo ahí; nunca justo después de un conector.
 - **Punto** para cerrar una idea. Prefiere dos frases a una con punto y coma.
 - **¿?** en toda pregunta, también en las retóricas, porque cambian la entonación.
 - **…** para dejar algo en el aire.
@@ -67,4 +68,4 @@ La voz hace las pausas y la entonación a partir de los signos:
 - [ ] Le hablo de tú, con al menos una pregunta a quien mira.
 - [ ] Cada frase enlazada con la anterior por un conector hablado (salvo el gancho); sin conectores de texto escrito ni voz pasiva.
 - [ ] Números redondeados y palabras difíciles escritas en `"say"`.
-- [ ] Comas donde se respira, `||` antes de cada revelación.
+- [ ] Comas donde se respira, ninguna tras un conector, y `||` solo en retos y revelaciones.
